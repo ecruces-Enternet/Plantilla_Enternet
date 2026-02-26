@@ -1,0 +1,39 @@
+\documentclass[12pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage{graphicx}
+\usepackage{ragged2e} % Justificación total
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{geometry}
+\usepackage[hidelinks]{hyperref}
+
+\usepackage{csquotes}
+\usepackage{biblatex}
+\usepackage{float}
+
+
+\addbibresource{bibliografia.bib}
+
+\geometry{margin=2.5cm}
+
+\begin{document}
+
+\input{Portada.tex}
+
+\newpage
+\tableofcontents
+\newpage
+
+\justifying % <-- activa justificación total
+
+\input{resumen.tex}
+\input{introduccion.tex}
+\input{capitulos/Perfilamiento}
+% Agrega más capítulos si es necesario
+\input{conclusiones.tex}
+\input{anexos.tex}
+
+\printbibliography
+
+\end{document}
